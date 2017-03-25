@@ -1,0 +1,3 @@
+> Important Notice: Those wishing to use this module you must have a Facebook app and SSL to create the app, also after you've created your app make sure that you enable it in App Reviews, this requires a working Contact Email filled in the Settings as well as all of the other required fields.
+
+To use this module you'll need to first upload it to your `/protected/modules` directory, after go to `/facebook/widgets/views/facebookframe.php` on this [line](https://github.com/GreenVolume/humhub-facebook-module/blob/master/widgets/views/facebookframe.php#L13) edit in your Facebook iframe which if you don't know, follow the steps on Facebook's [Developers site](https://developers.facebook.com/docs/plugins/page-plugin).
